@@ -2,4 +2,4 @@
 ## Carlos Juca
 ### @chjuca
 
-**clase de fundamentos de programación**
+**Clase de Fundamentos de Programación**
