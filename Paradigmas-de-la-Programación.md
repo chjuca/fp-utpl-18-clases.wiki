@@ -10,7 +10,19 @@ Un paradigma  de  programación indica  un  método  de  realizar cómputos y la
 * **Orientado a objetos:** Está basado en la idea de encapsular estado y operaciones en objetos. En general, la programación se resuelve comunicando dichos objetos a través de mensajes (programación orientada a mensajes). 
 * **Lógico:** Se basa en la definición de reglas lógicas para luego, a través de un motor de inferencias lógicas, responder preguntas planteadas al sistema y así resolver los problemas.
 
+**Lenguajes de Programación**
+Algunos lenguajes puede soportar múltiples paradigmas de programación.
+Por ejemplo, **C++** puede ser empleado para desarrollar software utilizando para ello un modelo de programación puramente **orientado a objetos** o bien puramente **estructurado**. 
+Por otro lado, algunos lenguajes han sido diseñados para soportar un único paradigma de programación, ese es el caso de **Smalltalk** que soporta únicamente la programación **orientada a objetos** o **Haskell** que solo soporta la programación **funcional**.
+Es realmente común el diseño de lenguajes que soporten múltiples paradigmas de programación. Estos lenguajes son aquellos que soportan al menos dos paradigmas. Dentro de esta categoría podemos encontrar:
+**PHP:** Imperativo, orientado a objetos y funcional
+**JavaScript:** Imperativo, orientado a objetos (prototipos) y funcional
+**Java: **Imperativo y orientado a objetos
+**Python y Ruby:** Imperativo, orientado a objetos y funcional
+**C++:** Imperativo, orientado a objetos y funcional 
+
 **BIBLIOGRAFIA**
 1. https://goo.gl/jG9Zsw
 2. https://goo.gl/cg8yQ3
 3. https://goo.gl/gHVA6n
+4. https://goo.gl/4RDJ58
