@@ -21,9 +21,13 @@ Por otro lado, algunos lenguajes han sido diseñados para soportar un único par
 Es realmente común el diseño de lenguajes que soporten múltiples paradigmas de programación. Estos lenguajes son aquellos que soportan al menos dos paradigmas. Dentro de esta categoría podemos encontrar:
 
 **PHP:** Imperativo, orientado a objetos y funcional
+
 **JavaScript:** Imperativo, orientado a objetos (prototipos) y funcional
-**Java: **Imperativo y orientado a objetos
+
+**Java: ** Imperativo y orientado a objetos
+
 **Python y Ruby:** Imperativo, orientado a objetos y funcional
+
 **C++:** Imperativo, orientado a objetos y funcional 
 
 **BIBLIOGRAFIA**
